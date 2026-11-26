@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Shuvrato Bhattacharjee - Full-Stack Developer">
+  <defs>
+    <linearGradient id="surfaceLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F6F8FA"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+
+    <radialGradient id="ambientBlueLight" cx="84%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#0969DA" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="ambientVioletLight" cx="94%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#8250DF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8250DF" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentStrokeLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8250DF" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <pattern id="dotGridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#6E7781" opacity="0.16"/>
+    </pattern>
+
+    <clipPath id="cardClipLight">
+      <rect x="0.5" y="0.5" width="1199" height="239" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipLight)">
+    <rect width="1200" height="240" fill="url(#surfaceLight)"/>
+    <rect width="1200" height="240" fill="url(#dotGridLight)"/>
+    <rect width="1200" height="240" fill="url(#ambientBlueLight)"/>
+    <rect width="1200" height="240" fill="url(#ambientVioletLight)"/>
+
+    <!-- Architectural geometric accent (right side) -->
+    <g transform="translate(860, 0)">
+      <circle cx="220" cy="120" r="148" fill="none" stroke="#D0D7DE" stroke-width="1" opacity="0.8"/>
+      <circle cx="220" cy="120" r="106" fill="none" stroke="url(#accentStrokeLight)" stroke-width="1"/>
+      <circle cx="220" cy="120" r="64" fill="none" stroke="#D0D7DE" stroke-width="1" stroke-dasharray="3 5" opacity="0.9"/>
+      <line x1="56" y1="120" x2="340" y2="120" stroke="#D0D7DE" stroke-width="0.75" opacity="0.75"/>
+      <line x1="220" y1="-20" x2="220" y2="260" stroke="#D0D7DE" stroke-width="0.75" opacity="0.75"/>
+      <circle cx="220" cy="120" r="4" fill="#0969DA"/>
+      <circle cx="295" cy="45" r="2.5" fill="#8250DF" opacity="0.85"/>
+      <circle cx="145" cy="195" r="2.5" fill="#1A7F37" opacity="0.85"/>
+    </g>
+
+    <!-- Status pill -->
+    <g transform="translate(48, 36)">
+      <rect width="156" height="26" rx="13" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+      <circle cx="15" cy="13" r="3.5" fill="#1A7F37"/>
+      <text x="27" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" fill="#1F2328" letter-spacing="0.4">OPEN TO WORK · BD</text>
+    </g>
+
+    <!-- Handle -->
+    <text x="1152" y="53" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#59636E">@shuvratobh</text>
+
+    <!-- Main heading -->
+    <text x="48" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1F2328" letter-spacing="-0.8">Shuvrato Bhattacharjee</text>
+
+    <!-- Subtitle -->
+    <text x="50" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#59636E" letter-spacing="0.1">Full-Stack Developer  ·  CS Student  ·  Web &amp; AI Systems</text>
+
+    <!-- Minimal stack pills -->
+    <g transform="translate(48, 182)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">
+      <rect x="0" y="0" width="90" height="26" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+      <text x="45" y="17" text-anchor="middle" fill="#1F2328">TypeScript</text>
+
+      <rect x="98" y="0" width="72" height="26" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+      <text x="134" y="17" text-anchor="middle" fill="#1F2328">Next.js</text>
+
+      <rect x="178" y="0" width="66" height="26" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+      <text x="211" y="17" text-anchor="middle" fill="#1F2328">React</text>
+
+      <rect x="252" y="0" width="76" height="26" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+      <text x="290" y="17" text-anchor="middle" fill="#1F2328">Node.js</text>
+
+      <rect x="336" y="0" width="96" height="26" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+      <text x="384" y="17" text-anchor="middle" fill="#1F2328">PostgreSQL</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="14" fill="none" stroke="#D0D7DE" stroke-width="1"/>
+</svg>

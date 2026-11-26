@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img src="./assets/banner.svg" alt="Shuvrato Bhattacharjee — Full-Stack Developer" width="100%" />
+  <img src="./assets/banner-dark.svg" alt="Shuvrato Bhattacharjee — Full-Stack Developer" width="100%" />
 </picture>
 
 CS student and full-stack developer based in Dhaka, building fast web applications, AI-powered products, and clean developer tooling.
